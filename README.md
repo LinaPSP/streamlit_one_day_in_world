@@ -51,6 +51,10 @@ Este proyecto no es solo una aplicación técnica; es el resultado de un proceso
 
 La aplicación está diseñada para ser fácil de entender y defender en una entrega académica, mostrando cómo la tecnología puede ayudar a organizar el conocimiento histórico de manera inteligente y sencilla.
 
+## Licencia
+
+Código bajo [MIT](LICENSE).
+
 ---
 
 <sub>Un trabajo de <b>Lina Paola Solórzano Prieto</b>, arquitecta · <a href="https://atmosferas.xyz">atmosferas.xyz</a> · <a href="https://github.com/LinaPSP">más trabajos</a></sub>
