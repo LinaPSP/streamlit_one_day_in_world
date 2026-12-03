@@ -1,3 +1,7 @@
+<p align="center">
+  <img src=".github/header.svg" alt="Un día en el mundo: hechos históricos de cualquier día del año"/>
+</p>
+
 # 🌍 Un día en el mundo
 
 <p align="center">
@@ -46,3 +50,7 @@ Este proyecto no es solo una aplicación técnica; es el resultado de un proceso
 ## 📌 Nota Académica
 
 La aplicación está diseñada para ser fácil de entender y defender en una entrega académica, mostrando cómo la tecnología puede ayudar a organizar el conocimiento histórico de manera inteligente y sencilla.
+
+---
+
+<sub>Un trabajo de <b>Lina Paola Solórzano Prieto</b>, arquitecta · <a href="https://atmosferas.xyz">atmosferas.xyz</a> · <a href="https://github.com/LinaPSP">más trabajos</a></sub>
